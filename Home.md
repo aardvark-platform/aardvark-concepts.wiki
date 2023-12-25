@@ -7,3 +7,4 @@ This wiki contains supplementary material for the [aardvark.docs wiki](https://g
 * [(paper sketch) Elmish](https://rawgit.com/wiki/aardvark-platform/aardvark.docs/docs/media/Elmish.html)
 * [[video] Speed Coding](https://www.youtube.com/watch?v=QjVRJworUOw)
 * [[video] project setup](https://www.youtube.com/watch?v=OEvQH0Yy1iM)
+* [[video] project setup 2](https://www.youtube.com/watch?v=uFtN9J52-nw)
